@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar';
+import Hero from '../components/Hero.astro';
+import Services from '../components/Services.astro';
+import Methodology from '../components/Methodology';
+import Workspace from '../components/Workspace';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout 
+  title="QualiSoft | Consultora TI con Calidad de Software ISO/IEC 29110"
+  description="Desarrollo de software a medida y consultoría B2B certificada bajo el estándar internacional NTP-ISO/IEC 29110. Garantía de entregables y gestión transparente."
+>
+  <!-- Barra de navegación interactiva (se monta inmediatamente en el cliente) -->
+  <Navbar client:load />
+
+  <!-- Sección Hero -->
+  <Hero />
+
+  <!-- Sección de Servicios Grid -->
+  <Services />
+
+  <!-- Sección de Metodología Interactiva (se monta en tiempo de inactividad) -->
+  <Methodology client:idle />
+
+  <!-- Sección del Workspace Simulador (se monta en tiempo de inactividad) -->
+  <Workspace client:idle />
+
+  <!-- Footer con insignia de calidad -->
+  <Footer />
+</Layout>
